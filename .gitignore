@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*
+!.env.example
+*.log
+.DS_Store
+lasagna-lending.db
+lasagna-lending.db-shm
+lasagna-lending.db-wal
